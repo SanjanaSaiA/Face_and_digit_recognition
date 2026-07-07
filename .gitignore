@@ -1,0 +1,42 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---- Virtual environments ----
+venv/
+.venv/
+env/
+ENV/
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- Datasets & large files ----
+Digit_recogniton/train.csv
+Digit_recogniton/sample_submission.csv
+Digit_recogniton/predictions.csv
+*.csv.zip
+*.zip
+Face_recognition/Testset/
+
+# ---- Trained models / weights ----
+*.h5
+*.weights.h5
+Digit_recogniton/model_architecture.json
+
+# ---- OS / Editor ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# ---- Logs ----
+*.log
